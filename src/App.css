@@ -4,6 +4,22 @@
   padding: 2rem;
   text-align: center;
 }
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* controls spacing between checkbox, text, and button */
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
 
 .logo {
   height: 6em;
